@@ -31,6 +31,12 @@ GOOGLE MAPS
 
 ![](https://github.com/Sansowj24/ASE-assignment6/blob/master/Documentation/GoogleMaps.PNG)
 
+WIREFRAMES
 
+![](https://github.com/Sansowj24/ASE-assignment6/blob/master/Documentation/appswf.png)
+
+![](https://github.com/Sansowj24/ASE-assignment6/blob/master/Documentation/googlemapswf.png)
+
+![](https://github.com/Sansowj24/ASE-assignment6/blob/master/Documentation/videoimagewf.PNG)
 
 
